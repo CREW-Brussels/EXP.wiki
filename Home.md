@@ -3,7 +3,10 @@ Embodied XR Performance framework: an open source framework for XR creation, wit
 Aside from code, we also publish workflows and guidelines about how we use XR.
 
 Vive Focus 3 LBE
+
 Xsens motion inertial capture
+
 Vive Ultimate Tracker
+
 Open Sound Control
 
