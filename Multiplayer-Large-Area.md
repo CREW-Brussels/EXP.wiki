@@ -1,4 +1,4 @@
-## How to set up a new multiplayer project properly?
+How to set up a new multiplayer project properly?
 
   
 
@@ -8,7 +8,7 @@
 
   
 
-#### Requirements for multiplayer mode
+## Requirements for multiplayer mode
 
 *   By clicking on the blueprint class logo, make sure that the world override is on **GameMode: Edit VRTrackingGame Mode**
 
@@ -35,9 +35,9 @@
 
   
 
-#### Building the app and making a local shortcut of your .exe app to allow it launching to your computer and device
+### Building the app and making a local shortcut of your .exe app to allow it launching to your computer and device
 
-### Connecting as a client
+#### Connecting as a client
 
 *   Platforms➝Windows➝Package project
 *   Once your build is done, click right on the .exe app, and **create a shortcut (right click ➝ more options)**
@@ -49,7 +49,8 @@
 *   Play on the Viewport button in unreal
 *   Open the shortcut .exe app
 
-### Launch a listen server from a package, to use the unreal editor for something else, while a project is playing
+#### Launch a listen server from a package
+to use the unreal editor for something else, while a project is playing
 
   
 
