@@ -12,7 +12,7 @@ SPIN uses Open Sound Control (OSC) to stream the trackers position and orientati
 
 #### **Demo** **Video**
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/atiAZ8TPYQ0/0.jpg)](https://www.youtube.com/watch?v=atiAZ8TPYQ0 )
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/atiAZ8TPYQ0/0.jpg)](https://www.youtube.com/watch?v=atiAZ8TPYQ0)
 
 
 ### Installing
@@ -105,11 +105,9 @@ Tracker0's position and rotation will be sent to `broadcast` as /SPIN/door 50 ti
 
 ### Example using SPIN and Unreal Engine
 
-(All of this will be uploaded on Github, because the current project is private and we need to post things in SPIN Public)
-
 Here (LINK COMING) is a set of blueprints, useful to make the link between the SPIN app and an Unreal project.
 
-VIDEO COMING
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v=-wacF5J9cqQ&ab_channel=CREW.BRUSSELS/0.jpg)](https://www.youtube.com/watch?v=-wacF5J9cqQ&ab_channel=CREW.BRUSSELS)
 
   
 
