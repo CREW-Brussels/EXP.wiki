@@ -5,7 +5,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ## **1.** **CREW General Workflows**
 
 ### **1.1 Vive Focus Essentials**
-#### 1.1.1 Vive Focus 3 LBE
+#### 1.1.1 Vive Focus 3
 test test test 
 #### 1.1.2 Vive Ultimate Tracker
 
