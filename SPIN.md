@@ -12,6 +12,7 @@ SPIN uses Open Sound Control (OSC) to stream the trackers position and orientati
 
 #### **Demo** **Video**
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/atiAZ8TPYQ0/0.jpg)](https://www.youtube.com/watch?v=atiAZ8TPYQ0 )
 
 
 ### Installing
