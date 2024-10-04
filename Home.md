@@ -16,7 +16,7 @@ Few lines on what is EMIL?
 
 ### 2.1 CIRCA
 ### 2.2 CHORUS
-### 2.3 Multiplayer Large Area
+### 2.3 [Multiplayer Large Area](https://github.com/CREW-Brussels/EXP/wiki/Multiplayer-Large-Area)
 ### 2.4 SPIN
 
 
