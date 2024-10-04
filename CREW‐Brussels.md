@@ -24,7 +24,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 
 [Auto-Rigging Pro Documentation](https://www.lucky3d.fr/auto-rig-pro/doc/)
 
-### Rigging
+##### Rigging
 
 The Blender add-on, after activation in Preferences, allows you to rig the character with Smart tool. First, you position dots on the body, then change skeleton settings to UE5, and press Go to generate a rig.
 
@@ -49,7 +49,7 @@ Recommendations:
 1. Use a character in a T pose as a starting point.
 2. Add a cube to the scene and scale down your character to the size of the cube. That’s a pretty accurate measurement of UE characters.
 
-### Export to UE5
+##### Export to UE5
 
 1. **Make sure the character's size is correct. Use a cube as a reference and apply transforms to the mesh.**
 2. Use the plugin “Export FBX” option to export it for UE5.
