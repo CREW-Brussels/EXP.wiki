@@ -1,6 +1,6 @@
 https://github.com/CREW-Brussels/SPIN
 
-## SPIN (SPatial Interface Network)
+# SPIN (SPatial Interface Network)
 
   
 
@@ -15,7 +15,7 @@ SPIN uses Open Sound Control (OSC) to stream the trackers position and orientati
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/atiAZ8TPYQ0/0.jpg)](https://www.youtube.com/watch?v=atiAZ8TPYQ0)
 
 
-### Installing
+## Installing
 
 Download the latest version [here](https://github.com/CREW-Brussels/SPIN/releases) or build from source.
 
@@ -35,13 +35,13 @@ Alternative to install the app via Obtainium (2D app with entering the github li
 *   Delete SPIN app if there is already one existing
 *   Install latest version via git
 
-### How to use SPIN
+## How to use SPIN
 
 Spin is intended to be left unattended (the proximity sensor should be blocked or the data rate will be limited to 1Hz) all configuration must be done through a web browser on port 8081 (the IP address is displayed in the headset for convenience).
 
   
 
-### Configuration Interface
+## Configuration Interface
 
 Once the application is launched connect to the configuration interface at `http://<headset-ip-address>:8081/`
 
@@ -49,7 +49,7 @@ Once the application is launched connect to the configuration interface at `http
 
   
 
-### Interface
+## Interface
 
 The interface is organized in 4 sections:
 
@@ -99,15 +99,14 @@ Tracker1's position and rotation will be sent to `broadcast` and `Another Server
 
 Tracker0's position and rotation will be sent to `broadcast` as /SPIN/door 50 times per seconds.
 
-  
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/c51a644a-7f2d-455f-9d25-62198a80accc/362234077-9adb714a-c1ea-43a5-b45a-7d51ac31f6bf.png)
 
-### Example using SPIN and Unreal Engine
+# Example using SPIN and Unreal Engine
 
 Here (LINK COMING) is a set of blueprints, useful to make the link between the SPIN app and an Unreal project.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v=-wacF5J9cqQ&ab_channel=CREW.BRUSSELS/0.jpg)](https://www.youtube.com/watch?v=-wacF5J9cqQ&ab_channel=CREW.BRUSSELS)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/-wacF5J9cqQ/0.jpg)](https://www.youtube.com/watch?v=-wacF5J9cqQ)
 
   
 
