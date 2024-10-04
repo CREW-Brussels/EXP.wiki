@@ -4,7 +4,19 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 
 ## **1.** **CREW General Workflows**
 
-## **2.** **EMIL**
+### 1.1 Vive Focus Essentials
+### 1.2 Unreal Engine Essentials
+### 1.3 Xsens Motion Capture system
+### 1.4 Auto-rigging
+### 1.5 Facial animation with Motion Capture
+### 1.6 Replicated audio stream from multiple sources
 
+## **2.** **EMIL**
+Few lines on what is EMIL?
+
+### 2.1 CIRCA
+### 2.2 CHORUS
+### 2.3 Multiplayer Large Area
+### 2.4 SPIN
 
 
