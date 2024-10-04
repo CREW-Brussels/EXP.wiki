@@ -8,7 +8,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ### 1.2 Unreal Engine Essentials
 ### 1.3 Xsens Motion Capture system
 ### 1.4 [Auto-rigging](https://github.com/CREW-Brussels/EXP/wiki/Auto%E2%80%90rigging)
-### 1.5 Facial animation with Motion Capture
+### 1.5 [Facial animation with Motion Capture](https://github.com/CREW-Brussels/EXP/wiki/Facial-animation-with-Motion-Capture)
 ### 1.6 Replicated audio stream from multiple sources
 
 ## **2.** **EMIL**
