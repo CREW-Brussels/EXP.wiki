@@ -19,6 +19,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ### **1.4 Animation components**
 
 #### 1.4.1 Auto-rigging
+##### Sources
 [Auto-Rigging Pro - Blender Market](https://blendermarket.com/products/auto-rig-pro?ref=247)
 
 [Auto-Rigging Pro Documentation](https://www.lucky3d.fr/auto-rig-pro/doc/)
