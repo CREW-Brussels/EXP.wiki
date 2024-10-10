@@ -2,7 +2,7 @@ Embodied XR Performance framework: an open source framework for XR creation, wit
 
 Aside from code, we also publish workflows and guidelines about how we use XR.
 
-## **1.** **CREW General Workflows**
+## **1.** **CREW XR Workflows**
 
 ### 1.1 Vive Essentials
 ### 1.2 Unreal Engine Essentials
@@ -11,8 +11,8 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ### 1.5 [Facial animation with Motion Capture](https://github.com/CREW-Brussels/EXP/wiki/Facial-animation-with-Motion-Capture)
 ### 1.6 Replicated audio stream from multiple sources
 
-## **2.** **EMIL**
-Few lines on what is EMIL?
+## **2.** **EXP**
+EXP is a framework for performative LBX. 
 
 ### 2.1 CIRCA
 ### 2.2 CHORUS
