@@ -108,6 +108,4 @@ If some parts don’t have enough points or if the environment/light changed too
 
 Save your modification and export the refined map on Vive Buisness+
 
-# Vive Ultimate Trackers
-
 
