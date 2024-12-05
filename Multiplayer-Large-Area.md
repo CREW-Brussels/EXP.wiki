@@ -1,4 +1,4 @@
-How to set up a new multiplayer project properly?
+How to set up a new multiplayer project properly? (updates to come in december 2024)
 
   
 
