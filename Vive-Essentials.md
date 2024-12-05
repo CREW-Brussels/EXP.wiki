@@ -22,7 +22,7 @@ Before making the map, check if the HMD is online (normal) or offline mode:
 
 \- If it is offline, you want to import the map locally. It’s not ideal but can be useful if you don’t have access to the internet. But that means you’ll have to individually import the map to the headset without making a group, and that once they are back online they’ll synchronize with the map of their group.
 
-\- Ideally, put them in normal mode (online) and make sure they connect to the Vive Buisiness+ Cloud (they should be connected to the internet) and that the one you are using to make the map is in a new group with no map assigned to it. That way, when the map is done, you can directly export it via Vive Business +. If your headset disconnected from the internet, you can always connect it through the vive manager phone app.
+\- Ideally, put them in normal mode (online) and make sure they connect to the Vive Business+ Cloud (they should be connected to the internet) and that the one you are using to make the map is in a new group with no map assigned to it. That way, when the map is done, you can directly export it via Vive Business +. If your headset disconnected from the internet, you can always connect it through the vive manager phone app.
 
   
 <img width="700" alt="Capture d’écran 2024-12-05 à 11 01 53" src="https://github.com/user-attachments/assets/5bbfd1b6-f917-4b3e-96e1-b237cb9ffbee">
