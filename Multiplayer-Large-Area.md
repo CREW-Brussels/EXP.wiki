@@ -41,7 +41,7 @@ How to set up a new multiplayer project properly?
 
 *   Platforms➝Windows➝Package project
 *   Once your build is done, click right on the .exe app, and **create a shortcut (right click ➝ more options)**
-*   Add " 127.0.0.1:17777" at the end of the target of the project shortcut
+*   Add "<serverIP>:17777" at the end of the target of the project shortcut
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/a2b9dbdf-4228-426f-8aac-55208c7d83a1/Screenshot%202024-09-06%20122158.png)
 
