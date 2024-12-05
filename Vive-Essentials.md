@@ -25,7 +25,7 @@ Before making the map, check if the HMD is online (normal) or offline mode:
 \- Ideally, put them in normal mode (online) and make sure they connect to the Vive Buisiness+ Cloud (they should be connected to the internet) and that the one you are using to make the map is in a new group with no map assigned to it. That way, when the map is done, you can directly export it via Vive Business +. If your headset disconnected from the internet, you can always connect it through the vive manager phone app.
 
   
-<img width="1429" alt="Capture d’écran 2024-12-05 à 11 01 53" src="https://github.com/user-attachments/assets/5bbfd1b6-f917-4b3e-96e1-b237cb9ffbee">
+<img width="700" alt="Capture d’écran 2024-12-05 à 11 01 53" src="https://github.com/user-attachments/assets/5bbfd1b6-f917-4b3e-96e1-b237cb9ffbee">
 
   
 #### Vive Manager App (on the phone)
@@ -34,16 +34,13 @@ Before making the map, check if the HMD is online (normal) or offline mode:
 
 Settings>Connectivity>Phone pairing
 
-  
-![IMG_4527](https://github.com/user-attachments/assets/faf19fa2-2151-4f9b-b894-6c90f4df2dcc)
-
+<img src="https://github.com/user-attachments/assets/faf19fa2-2151-4f9b-b894-6c90f4df2dcc" height="500"/>
 
 
 \- On the app: Enterprise Features>LBE map configuration>Map Creation>Select Marker> import the Json file created earlier (the ids are always the same so it can always be the same one)>start
 
 ￼
-![IMG_4523](https://github.com/user-attachments/assets/1c81d100-33b8-4188-8e44-f10fa9d27245)
-
+<img src="https://github.com/user-attachments/assets/1c81d100-33b8-4188-8e44-f10fa9d27245" height="800"/>
 
 
 
@@ -78,8 +75,7 @@ For each section:
 #### After map creation, VR Space Setup
 
   
-![IMG_4525](https://github.com/user-attachments/assets/928042c6-7a9e-43ed-a695-c221fba4acbe)
-
+<img src="https://github.com/user-attachments/assets/928042c6-7a9e-43ed-a695-c221fba4acbe" height="800"/>
 
 
 \- Chose your center (ideally in front of a marker)
@@ -90,22 +86,17 @@ For each section:
 
 ￼- Export the map
 
-<img width="1321" alt="Capture d’écran 2024-12-05 à 11 06 08" src="https://github.com/user-attachments/assets/dca7f128-0b9f-44de-928c-b6699fc74946">
-
+<img width="700" alt="Capture d’écran 2024-12-05 à 11 06 08" src="https://github.com/user-attachments/assets/dca7f128-0b9f-44de-928c-b6699fc74946">
 
 
 Once the map is exported, you can check if you want with if the headsets reconnects with most of the markers and the environment. If it’s not the case in all of the space, use [Vive Environment scanner app](https://forum.htc.com/topic/16191-lbe-features-environment-scanner-20/) on the headset and check if every location has enough tracking points. (should be over 50 points).
 
 #### Map refinement
 
-￼
-![IMG_4526](https://github.com/user-attachments/assets/6ac21739-c277-46aa-8416-d9c2516a9bd8)
-
+<img src="https://github.com/user-attachments/assets/6ac21739-c277-46aa-8416-d9c2516a9bd8" height="800"/>
 
 If some parts don’t have enough points or if the environment/light changed too much, you can refine your app with the Vive manager app on your phone. Move a bit around the space so the headset has found back tracking (go near a sweet spot), soon after you’ll be able to scan the part of the space that was not tracking well.
 
   
 
-Save your modification and export the refined map on Vive Buisness+
-
-
+Save your modification and export the refined map on Vive Business+
