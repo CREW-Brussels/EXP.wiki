@@ -61,7 +61,7 @@ to use the unreal editor for something else, while a project is playing
 *   Play on the Viewport button in unreal
 *   Open the shortcut .exe app
 
-####Player Groups
+#### Player Groups
 (more details to come)
 
 In UE, we can define different player groups that will have different behaviours.
