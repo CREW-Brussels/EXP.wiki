@@ -1,12 +1,9 @@
 How to set up a new multiplayer project properly? (updates to come in december 2024)
 
-  
 
-*   Download ![](https://t9012172487.p.clickup-attachments.com/t9012172487/c8fa8080-01a1-4c99-bfc8-bf5d463b8f24/image.png)[**VRTrackingDemo**](https://github.com/CREW-Brussels/VRTrackingDemo)
-*   Add [CREW\_snail](https://github.com/CREW-Brussels/CREW_snail.git) and [CREWVRTracking](https://github.com/CREW-Brussels/CREWVRTracking) to the Plugins folder in the project
-*   Open VRTrackingDemo
 
-  
+*   Download[**VRTrackingDemo**](https://github.com/CREW-Brussels/CREW_LBX)
+
 
 ## Requirements for multiplayer mode
 
