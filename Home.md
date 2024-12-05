@@ -19,6 +19,6 @@ EXP is a framework for performative LBX.
 ### 2.2 CHORUS
 ### 2.3 [Multiplayer Large Area](https://github.com/CREW-Brussels/EXP/wiki/Multiplayer-Large-Area)
 ### 2.4 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN)
-### 2.5 [Animation Utilities] 
+### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities)
 
 
