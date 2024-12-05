@@ -2,7 +2,7 @@ How to set up a new multiplayer project properly? (updates to come in december 2
 
 
 
-*   Download[**VRTrackingDemo**](https://github.com/CREW-Brussels/CREW_LBX)
+*   Download [**VRTrackingDemo**](https://github.com/CREW-Brussels/CREW_LBX)
 
 
 ## Requirements for multiplayer mode
