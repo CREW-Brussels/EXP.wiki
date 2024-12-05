@@ -4,7 +4,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 
 ## **1.** **CREW XR Workflows**
 
-### 1.1 Vive Essentials
+### 1.1 [Vive Essentials](https://github.com/CREW-Brussels/EXP/wiki/Vive-Essentials)
 ### 1.2 Unreal Engine Essentials
 ### 1.3 Xsens Motion Capture system
 ### 1.4 [Auto-rigging](https://github.com/CREW-Brussels/EXP/wiki/Auto%E2%80%90rigging)
