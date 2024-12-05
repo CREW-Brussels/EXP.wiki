@@ -1,14 +1,6 @@
-# Vive Focus 3
-
-# Map Making
+# Map Making with Vive Focus 3
 
 November 2024 (this can change with Vive's updates..)
-
-  
-
-## Map making 101 with Vive Focus 3
-
-  
 
 ### Map preparation
 
