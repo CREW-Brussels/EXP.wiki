@@ -15,8 +15,8 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ## **2.** **EXP**
 EXP is a framework for performative LBX. 
 
-### 2.1 CIRCA
-### 2.2 CHORUS
+### 2.1 [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA)
+### 2.2 [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS)
 ### 2.3 [Multiplayer Large Area](https://github.com/CREW-Brussels/EXP/wiki/Multiplayer-Large-Area)
 ### 2.4 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN)
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities)
