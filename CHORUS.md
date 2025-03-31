@@ -2,6 +2,8 @@
 
 CHORUS Animation Subsystem is a group of tools that help creating a bridge between the performers and multiple animation possibilities. Either the performer wishes to duplicate themselves, record and replay animation on an avatar, or incorporate any avatar, the possibilities are endless.
 
+
+***
   
 
 Here is the detailed list of what it is constituted of:
@@ -25,25 +27,30 @@ Download CHORUS Plugin here (link incoming)
 
 (Don't forget to activate it in the plugins section)
 
-####   
 
-#### _Good to know_
+***
 
-* Cue point: A cue point is a defined position marker that belongs to a track.
 
-* Control ID: will change name and become **owner**
+> #### _Good to know_
 
-## Example 1: Record and Replay any animation
+> * Cue point: A cue point is a defined position marker that belongs to a track.
+
+> * Control ID: will change name and become **owner**
+
+
+***
+
+# Example 1: Record and Replay any animation
 
   
 ![CHORUS-Record_Replay](https://github.com/user-attachments/assets/45a60d18-13c0-48f1-b2ef-756e7e0330a5)
 
 
-In this first example, we are going to replay and record an animation on a desired mesh.
+> In this first example, we are going to replay and record an animation on a desired mesh.
 
-  
+***
 
-*   Create two animation blueprints:
+## 1. Create two animation blueprints:
 
   
 
@@ -53,7 +60,7 @@ It's composed of a sequence player (or live link if you're using MOCAP) and Chor
 
   
 
-_For the example, we are using a run animation._
+> _For the example, we are using a run animation._
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/e3c699c7-38b3-481f-ac27-f5861762dde3/Screenshot%202025-03-28%20122013.png)
 
@@ -65,13 +72,13 @@ It's composed of a sequence player (or live link if you're using MOCAP) and Chor
 
   
 
-_For the example, we are using an idle animation._
+> _For the example, we are using an idle animation._
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/9ed403c3-f32f-4ad2-8742-f0fcd8ce160f/Screenshot%202025-03-28%20122814.png)
 
-  
+***
 
-*   Create two actor blueprints:
+## 2. Create two actor blueprints:
 
   
 
@@ -91,16 +98,19 @@ _For the example, we are using an idle animation._
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/ac3892ef-8629-4012-93de-e16afb5df8f4/image.png)
 
-*  Use the APB\_ChorusPlayer we previously created
+*  Use the APB_ChorusPlayer we previously created
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/9b170ee9-be70-4107-bf02-aa40e6cddf0e/Screenshot%202025-03-28%20134749.png)
 
   
 
+***
+
   
 
-→ **BP_ChorusRecorder**
-_in the event graph_
+## 3. Edit **BP_ChorusRecorder**
+
+> _in the event graph_
 
   
 As part of the example, we've decided here to add debug key O to start and stop/play the recordings. You should then first enable inputs in the event graph.
@@ -115,7 +125,9 @@ BP_ChorusRecorder is used to start and stop the recording. It then creates the l
 
   
 
-Cue points from start and stop recording nodes should be promoted as variables ![](https://t9012172487.p.clickup-attachments.com/t9012172487/d0d04ba3-f41a-45a4-92d6-00380e1c2db1/Screenshot%202025-03-28%20142538.png)( imagine them being brackets in the track \[ \] )
+Cue points from start and stop recording nodes should be promoted as variables 
+> ![](https://t9012172487.p.clickup-attachments.com/t9012172487/d0d04ba3-f41a-45a4-92d6-00380e1c2db1/Screenshot%202025-03-28%20142538.png)
+( imagine them being brackets in the track \[ \] )
 
   
 
@@ -131,9 +143,9 @@ After the Stop recording node, with the node _Get Actor of Class,_ link call Act
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/7c841c53-0e06-4bd3-9ad7-bd554187d0e0/Screenshot%202025-03-28%20142408.png)
 
-  
+***
 
-*   **BP\_ChorusPlayer**
+## 4. Edit **BP\_ChorusPlayer**
 
   
 
@@ -149,21 +161,21 @@ We here use the node Set Player Speed to modify and add the inputs on our replay
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/02d12b9f-0241-4c1e-a7b0-9583ba2868b0/Screenshot%202025-03-28%20150551.png)
 
-  
+***
 
-## Example 2: Echoes
+# Example 2: Echoes
 
 
 ![CHORUS_Echoes](https://github.com/user-attachments/assets/1a9fa0d3-403c-4681-804f-4ac6bc9de0dc)
 
-In this example, we are creating iterations of an animation.
+> In this example, we are creating iterations of an animation.
 
   
 
 -> We are using the same steps as the previous example. We need to add a few different nodes. The difference between this example and the last is that the Echoes are not targeted to a player skeleton mesh directly present in the scene.
 
 
-* Additional note: We are using here an additional blueprint from the plugin called EchoManager.
+> * Additional note: We are using here an additional blueprint from the plugin called EchoManager.
 EchoManager will create, depending on the echo count, a pool with all of the echoes before they appear. They are basically present already but invisible.
 Using that, all of the echoes are able to be recorded and replayed using our CIRCA tool for example.
 
