@@ -78,7 +78,7 @@ It's composed of a sequence player (or live link if you're using MOCAP) and Chor
 
 ***
 
-## 2. Create two actor blueprints:
+## 2. Create two actor blueprints
 
   
 
