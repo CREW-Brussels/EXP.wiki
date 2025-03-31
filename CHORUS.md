@@ -27,13 +27,13 @@ Download CHORUS Plugin here (link incoming)
 
 ####   
 
-#### Good to know
+#### _Good to know_
 
-**Cue point**: A cue point is a defined position marker that belongs to a track.
+* Cue point: A cue point is a defined position marker that belongs to a track.
 
-**Control ID** will change name and become **owner**
+* Control ID: will change name and become **owner**
 
-#### **Example 1: Record and Replay any animation**
+## Example 1: Record and Replay any animation
 
   
 ![CHORUS-Record_Replay](https://github.com/user-attachments/assets/45a60d18-13c0-48f1-b2ef-756e7e0330a5)
@@ -77,21 +77,21 @@ _For the example, we are using an idle animation._
 
 → **BP\_ChorusRecorder**
 
-Import your skeleton mesh in the blueprint
+* Import your skeleton mesh in the blueprint
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/069fd209-4656-4cc4-a5ba-058ace23a82a/Screenshot%202025-03-28%20134109.png)
 
-Use the APB\_ChorusRecorder we previously created
+* Use the APB_ChorusRecorder we previously created
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/62dbeb31-6260-4fe5-9799-9514bdffe78e/Screenshot%202025-03-28%20134218.png)
 
 → **BP\_ChorusPlayer**
 
-*       *   Import your skeleton mesh in the blueprint
+* Import your skeleton mesh in the blueprint
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/ac3892ef-8629-4012-93de-e16afb5df8f4/image.png)
 
-*       *   Use the APB\_ChorusPlayer we previously created
+*  Use the APB\_ChorusPlayer we previously created
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/9b170ee9-be70-4107-bf02-aa40e6cddf0e/Screenshot%202025-03-28%20134749.png)
 
@@ -99,12 +99,10 @@ Use the APB\_ChorusRecorder we previously created
 
   
 
-*   **BP\_ChorusRecorder**
-
-event graph
+→ **BP_ChorusRecorder**
+_in the event graph_
 
   
-
 As part of the example, we've decided here to add debug key O to start and stop/play the recordings. You should then first enable inputs in the event graph.
 
   
@@ -113,7 +111,7 @@ As part of the example, we've decided here to add debug key O to start and stop/
 
   
 
-BP\_ChorusRecorder is used to start and stop the recording. It then create the link with the BP\_Chorus Player.
+BP_ChorusRecorder is used to start and stop the recording. It then creates the link with the BP\_Chorus Player.
 
   
 
@@ -139,7 +137,7 @@ After the Stop recording node, with the node _Get Actor of Class,_ link call Act
 
   
 
-As part of the example, we've decided here to add inputs + and - and from the gramepad controller to modify the speed. You should then first enable inputs in the event graph
+As part of the example, we've decided here to add inputs + and - and from the gamepad controller to modify the speed. You should then first enable inputs in the event graph
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/affa0c04-113e-45b5-be60-248c24a056ae/Screenshot%202025-03-28%20145656.png)
 
@@ -153,7 +151,7 @@ We here use the node Set Player Speed to modify and add the inputs on our replay
 
   
 
-**Example 2: Echoes**
+## Example 2: Echoes
 
 
 ![CHORUS_Echoes](https://github.com/user-attachments/assets/1a9fa0d3-403c-4681-804f-4ac6bc9de0dc)
@@ -162,14 +160,11 @@ In this example, we are creating iterations of an animation.
 
   
 
-We are using the same steps as the previous example. We need to add a few different nodes. The difference between this example and the last is that the Echoes are not targeted to a player skeleton mesh directly present in the scene.
+-> We are using the same steps as the previous example. We need to add a few different nodes. The difference between this example and the last is that the Echoes are not targeted to a player skeleton mesh directly present in the scene.
 
-  
 
-Additional note: We are using here an additional blueprint from the plugin called EchoManager.
-
+* Additional note: We are using here an additional blueprint from the plugin called EchoManager.
 EchoManager will create, depending on the echo count, a pool with all of the echoes before they appear. They are basically present already but invisible.
-
 Using that, all of the echoes are able to be recorded and replayed using our CIRCA tool for example.
 
   
