@@ -32,10 +32,8 @@ Download CHORUS Plugin here (link incoming)
 
 
 > #### _Good to know_
-
-> * Cue point: A cue point is a defined position marker that belongs to a track.
-
-> * Control ID: will change name and become **owner**
+* Cue point: A cue point is a defined position marker that belongs to a track.
+* Control ID: will change name and become **owner**
 
 
 ***
