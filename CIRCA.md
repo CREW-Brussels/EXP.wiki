@@ -35,3 +35,11 @@ Add the component **CIRCA_Recorded**
 >In the case you have a VR Player, also add the component in BP_XR_CIRCA_Player created earlier.
 
 5. Use key R to Record the scene and E to End the Recording
+
+### REPLAY
+
+1. Duplicate the level and open it 
+
+2. Change the Game Mode World Overridden, to **BP_CIRCA_Replay_GameMode**
+
+3. 
