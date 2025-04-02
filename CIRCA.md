@@ -2,6 +2,8 @@ CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Un
 
 # How to use CIRCA in a project?
 
+### RECORD
+
 1. Download CIRCA Plugin (Link coming)
 
 2. In your scene that needs to be recorded:
@@ -15,6 +17,21 @@ CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Un
 > * Edit it 
 > * Go to: File > Reparent Blueprint > **BP_CIRCA_Record_GameMode**
 > * Player State Class: BP_XR_PlayerState
-> * Default Pawn Class: BP_XR_Player
+> * Default Pawn Class: create new blueprint class pawn, Reparented from BP_XR_Player. Here we're naming it BP_XR_CIRCA_Player.
 
-![Screenshot 2025-04-02 160419](https://github.com/user-attachments/assets/3c163287-e5a2-4e20-ad03-b0bbeb27a819)
+> ![Screenshot 2025-04-02 163434](https://github.com/user-attachments/assets/1c8e825f-8cdb-460c-88b4-e139d758ca4e)
+
+
+3. Change Net Mode as: **Play as listen server**
+
+![Screenshot 2025-04-02 161911](https://github.com/user-attachments/assets/1dc533b8-5fb3-448e-8660-97cfebdc8a94)
+
+4. For **every movable element that needs to be recorded**: 
+
+Add the component **CIRCA_Recorded**
+
+![Screenshot 2025-04-02 164031](https://github.com/user-attachments/assets/0388d8a7-0d3c-494b-91ea-b2b2a7a89aed)
+
+>In the case you have a VR Player, also add the component in BP_XR_CIRCA_Player created earlier.
+
+5. Use key R to Record the scene and E to End the Recording
