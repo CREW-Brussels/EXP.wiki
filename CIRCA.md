@@ -42,4 +42,24 @@ Add the component **CIRCA_Recorded**
 
 2. Change the Game Mode World Overridden, to **BP_CIRCA_Replay_GameMode**
 
-3. 
+3. Open the Sequencer and drop the scene level sequence in the scene
+
+**In details -> add Tag: CIRCA**
+
+![Screenshot 2025-04-03 121817](https://github.com/user-attachments/assets/2e82098c-a103-4028-9920-a51072f6ee17)
+
+### Package the project into an app
+
+1. In Editor -> Project Settings -> Maps & Modes
+
+Change the default map to the CIRCA Player map you last created:
+
+
+![Screenshot 2025-04-03 144807](https://github.com/user-attachments/assets/d457f21d-d68a-4c7c-a5ba-ba54228d6e7f)
+
+2. Package your project for Windows, no additional settings have to be modified
+
+![Screenshot 2025-04-03 145005](https://github.com/user-attachments/assets/2c2b650d-ba8e-4e7f-8604-4999b0c7fc53)
+
+-> You should now have a working app 
+
