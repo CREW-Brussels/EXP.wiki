@@ -1,5 +1,7 @@
 CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Unreal, baking them into a standalone application which can be used for playback with or without VR headset.
 
+>CIRCA is still going under a bit of refactoring, in particular regarding the UI/UX to replay in VR.
+
 # How to use CIRCA in a project?
 
 ### RECORD
