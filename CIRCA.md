@@ -2,6 +2,8 @@ CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Un
 
 >CIRCA is still going under a bit of refactoring, in particular regarding the UI/UX to replay in VR.
 
+![CIRCA_GIF_vf](https://github.com/user-attachments/assets/fa80f8b4-c44d-4c81-8e56-f733eb23fecf)
+
 # How to use CIRCA in a project?
 
 ### RECORD
