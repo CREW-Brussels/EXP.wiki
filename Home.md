@@ -13,7 +13,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ### 1.6 [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
 
 ## **2.** **EXP**
-EXP is a framework for performative LBX. 
+EXP is a framework for performative LBX. It combines state-of-the-art features for live perfomance in VR with motion capture and is built from the ground up for multiplayer applications.
 
 ### 2.1 [CREW XR Template](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Template)
 ### 2.2 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN)
