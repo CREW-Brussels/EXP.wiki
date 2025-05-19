@@ -15,10 +15,15 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ## **2.** **EXP**
 EXP is a framework for performative LBX. It combines state-of-the-art features for live perfomance in VR with motion capture and is built from the ground up for multiplayer applications.
 
-### 2.1 [CREW XR Template](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Template) A pre-configured Unreal Engine template project.
-### 2.2 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN) A utility hub for streaming spatial peripherals over the network.
-### 2.3 [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) Advanced tools for live recording, playing and manipulating motion captura and other animation data.
-### 2.4 [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA) An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
-### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
+### 2.1 [CREW XR Template](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Template) 
+A pre-configured Unreal Engine template project.
+### 2.2 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN) 
+A utility hub for streaming spatial peripherals over the network.
+### 2.3 [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
+Advanced tools for live recording, playing and manipulating motion captura and other animation data.
+### 2.4 [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA) 
+An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
+### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
+Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
 
 
