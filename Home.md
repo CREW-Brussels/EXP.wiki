@@ -20,7 +20,7 @@ A pre-configured Unreal Engine template project.
 ### 2.2 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN) 
 A utility hub for streaming spatial peripherals over the network.
 ### 2.3 [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
-Advanced tools for live recording, playing and manipulating motion captura and other animation data.
+Advanced tools for recording, playing and manipulating motion capture and other animation data during live performance.
 ### 2.4 [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA) 
 An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
