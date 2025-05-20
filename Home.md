@@ -26,6 +26,7 @@ An archival tool that allows for full recording of performances, which can be pl
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
 Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
 ### 2.6 [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
+Replicate audio over local network to VR clients
 ### 2.7 Magic Leap utilities
 A set of tools for Magic Leap AR glasses
 
