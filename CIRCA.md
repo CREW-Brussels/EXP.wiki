@@ -1,6 +1,7 @@
 # CIRCA
+***
 Full Sub-module [here](https://github.com/CREW-Brussels/CIRCAPlayer)
-
+***
 
 CIRCA (Crew InteRaCtive Archive) is an implementation for Unreal Engine aimed at recording Location Based experiences and performances (LBX) into Unreal, baking them into a standalone application for playback with or without VR headset.
 
