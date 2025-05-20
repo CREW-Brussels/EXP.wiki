@@ -1,8 +1,7 @@
-https://github.com/CREW-Brussels/SPIN
-
 # SPIN (SPatial Interface Network)
-
-  
+***
+Full Sub-module [here](https://github.com/CREW-Brussels/SPIN)
+***
 
 SPIN is an app that runs on a a Vive Focus 3 (it probably works on other Vive VR headsets) and acts as a bridge to use Vive Trackers such as [Vive Ultimate Trackers](https://www.vive.com/us/support/vive-xr/category_howto/installing-tracker-accessories.html) on other platforms.
 
