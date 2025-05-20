@@ -1,5 +1,7 @@
 # CHORUS
 
+Full Sub-module [here](https://github.com/CREW-Brussels/CHORUS)
+
 The _CHORUS Animation Subsystem_ is a set of tools that help bridge the gap between performers and a variety of animation possibilities. Whether the performers want to duplicate themselves, record and play an animation on an avatar, or incorporate any avatar, the possibilities are endless.
 
 > As an analogy, imagine you are recording a video (using a **recorder**): you record and then it creates a **track** (a file) composed of multiple frames (numbers). A precise frame is called a **cue point** and acts as a **bookmark**. Once this video is recorded, you can open a video player to read and watch this track. You are then using a **player**. That is basically what we are doing using Chorus Subsystem.
