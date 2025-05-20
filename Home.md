@@ -25,5 +25,7 @@ Advanced tools for recording, playing and manipulating motion capture and other 
 An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
 Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
+### 2.6 Magic Leap utilities
+A set of tools for Magic Leap AR glasses
 
 
