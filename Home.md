@@ -24,7 +24,7 @@ Advanced tools for recording, playing and manipulating motion capture and other 
 ### 2.4 [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA) 
 An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
-Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
+Tools for streaming motion capture data to embedded devices, drift correction of inertial mocap suits etc.
 ### 2.6 [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
 Replicate audio over local network to VR clients
 ### 2.7 Magic Leap utilities
