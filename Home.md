@@ -10,7 +10,7 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ### 1.3 Xsens Motion Capture system
 ### 1.4 [Auto-rigging](https://github.com/CREW-Brussels/EXP/wiki/Auto%E2%80%90rigging)
 ### 1.5 [Facial animation with Motion Capture](https://github.com/CREW-Brussels/EXP/wiki/Facial-animation-with-Motion-Capture)
-### 1.6 [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
+
 
 ## **2.** **EXP**
 EXP is a framework for performative LBX. It combines state-of-the-art features for live perfomance in VR with motion capture and is built from the ground up for multiplayer applications.
@@ -25,7 +25,8 @@ Advanced tools for recording, playing and manipulating motion capture and other 
 An archival tool that allows for full recording of performances, which can be played back with a dedicated player as an interactive 3D environment.
 ### 2.5 [Animation Utilities](https://github.com/CREW-Brussels/EXP/wiki/Animation-Utilities) 
 Tools for streaming motion capture data to embedded devices, drift correction of inertail mocap suits etc.
-### 2.6 Magic Leap utilities
+### 2.6 [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
+### 2.7 Magic Leap utilities
 A set of tools for Magic Leap AR glasses
 
 
