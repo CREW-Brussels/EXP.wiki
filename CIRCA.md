@@ -1,30 +1,46 @@
-CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Unreal, baking them into a standalone application which can be used for playback with or without VR headset.
+# CIRCA
 
->CIRCA is still going under a bit of refactoring, in particular regarding the UI/UX to replay in VR.
+CIRCA (Crew InteRaCtive Archive) is an implementation for Unreal Engine aimed at recording Location Based experiences and performances (LBX) into Unreal, baking them into a standalone application for playback with or without VR headset.
+
+CIRCA is currently in active development, in particular regarding the UI/UX to replay in VR.
 
 ![CIRCA_GIF_vf](https://github.com/user-attachments/assets/fa80f8b4-c44d-4c81-8e56-f733eb23fecf)
 
+***
 # How to use CIRCA in a project?
+
+### REQUIREMENTS
+
+* Unreal Engine 5.3
+* Download CIRCA Plugin (Link coming) and install it to your project's PlugIn folders.
+* Make sure it's actvated in the Plugin's menu.
+
+***
 
 ### RECORD
 
-1. Download CIRCA Plugin (Link coming)
+In your scene that will be recorded:
 
-2. In your scene that needs to be recorded:
-* Change the Game Mode Class of your scene in World Overridden
-* Change it to **BP_CIRCA_Record_GameMode**
+1. Change the Game Mode Class of your scene in World Overridde
+
+3. Change it to **BP_CIRCA_Record_GameMode**
+-> In UE, the Game Mode acts as the blueprint for the overall gameplay logic, determining aspects such as player characters. Here, changing the Gamemode to the **BP_CIRCA_Record_GameMode** will allow us to use CIRCA's recording tools.
 
 ![Screenshot 2025-04-02 154344](https://github.com/user-attachments/assets/bd06c6b0-39e0-413e-bdb1-a2f8e3a33f5a)
 
-> Additional note: If you are using VR, and in that case our CREW XR Template (link coming), you should:
-> * Create a new Game Mode in World Overridden, from GameModeBase
+***
+> Additional note: If you are using VR, and our CREW XR Template (link coming), you should follow the next steps. It allows using VR Players, at the same time as using settings to record our performance with CIRCA.
+> * Create a new Game Mode in World Overridde, inherited from GameModeBase
 > * Edit it 
 > * Go to: File > Reparent Blueprint > **BP_CIRCA_Record_GameMode**
 > * Player State Class: BP_XR_PlayerState
-> * Default Pawn Class: create new blueprint class pawn, Reparented from BP_XR_Player. Here we're naming it BP_XR_CIRCA_Player.
 
-> ![Screenshot 2025-04-02 163434](https://github.com/user-attachments/assets/1c8e825f-8cdb-460c-88b4-e139d758ca4e)
+> ![GameMode_CIRCA_XR-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e833ea54-4140-4be9-9e6e-984cd542db92)
 
+> * Default Pawn Class: create new blueprint class pawn, reparented from BP_XR_Player. Here we're naming it BP_XR_CIRCA_Player.
+
+> ![BP_CIRCA_XR_Player-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/0abe4c9a-1a06-4fb5-92d3-dba6841c0a82)
+***
 
 3. Change Net Mode as: **Play as listen server**
 
@@ -32,32 +48,41 @@ CIRCA (Crew InteRaCtive Archive) is a way for recording LBX performances into Un
 
 4. For **every movable element that needs to be recorded**: 
 
-Add the component **CIRCA_Recorded**
+Edit them, and add the component **CIRCA_Recorded**
 
 ![Screenshot 2025-04-02 164031](https://github.com/user-attachments/assets/0388d8a7-0d3c-494b-91ea-b2b2a7a89aed)
 
->In the case you have a VR Player, also add the component in BP_XR_CIRCA_Player created earlier.
+> In the case you have a VR Player, also add the component in BP_XR_CIRCA_Player created earlier.
 
-5. Use key R to Record the scene and E to End the Recording
+5. Use key R to Record the scene and E to End the Recording in the editor of the server, while the level is being played.
+
+***
 
 ### REPLAY
 
-1. Duplicate the level and open it 
+Perform the following steps after having made a recording: 
 
-2. Change the Game Mode World Overridden, to **BP_CIRCA_Replay_GameMode**
+1. Duplicate the level and open it. We will use this second level to replay the recordings.
 
-3. Open the Sequencer and drop the scene level sequence in the scene
+2. Change the Game Mode World Overridde, to **BP_CIRCA_Replay_GameMode**
+
+3. Open the Sequencer and drop the scene Level Sequence in the scene. You should find the Level Sequence asset of your recording in Cinematics > Takes > Date > Scene_1_01
+
+4. Drag and drop it in your scene
 
 **In details -> add Tag: CIRCA**
+![Screenshot 2025-05-19 163801](https://github.com/user-attachments/assets/c86b4598-94ce-4290-b26d-31715f9ed297)
 
 ![Screenshot 2025-04-03 121817](https://github.com/user-attachments/assets/2e82098c-a103-4028-9920-a51072f6ee17)
+
+
+***
 
 ### Package the project into an app
 
 1. In Editor -> Project Settings -> Maps & Modes
 
 Change the default map to the CIRCA Player map you last created:
-
 
 ![Screenshot 2025-04-03 144807](https://github.com/user-attachments/assets/d457f21d-d68a-4c7c-a5ba-ba54228d6e7f)
 
@@ -67,3 +92,15 @@ Change the default map to the CIRCA Player map you last created:
 
 -> You should now have a working app 
 
+***
+
+## About
+<img src="https://github.com/user-attachments/assets/bc9dba6e-2478-4d09-86ca-c735ae73f21b" alt="CREW-LOGO" width="130"/>  
+<img src="https://emil-xr.eu/wp-content/uploads/2022/10/logo_emil-272x300.png)" alt="EMIL-XR-LOGO" width="100"/>
+
+> CIRCA, a submodule of EXP, is being developed by [CREW](http://crew.brussels) as part of [EMIL](https://emil-xr.eu/), the European Media and Immersion Lab, an Innovation Action funded by the European Union and co-funded by Innovate UK. 
+
+## Funding
+<img src="https://emil-xr.eu/wp-content/uploads/2022/10/EN-Funded-by-the-EU-POS-1024x215.png)" alt="EU" height="100"/>
+
+> This project has received funding from the European Union's Horizon Europe Research and Innovation Programme under Grant Agreement No 101070533 EMIL.
