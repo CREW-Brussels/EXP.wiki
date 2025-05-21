@@ -34,6 +34,8 @@ How to set up a new multiplayer project properly? (updates to come for the compl
 
 ### Building the app and making a local shortcut of your .exe app to allow it launching to your computer and device
 
+IF YOU DON'T USE THE CREWNETWORK(LINK HERE TO SEE DOCUMENTATION) FRAMEWORK PLUGIN DO THIS:
+
 #### Connecting as a client
 
 *   Platforms➝Windows➝Package project
@@ -57,10 +59,3 @@ to use the unreal editor for something else, while a project is playing
 *   Open Vive business streaming on your headset
 *   Play on the Viewport button in unreal
 *   Open the shortcut .exe app
-
-#### Player Groups
-(more details to come)
-
-In UE, we can define different player groups that will have different behaviours.
-
-For example, I have 3 immersants and I want them to trigger different objects. Then, in the shortcut, I'll put <group=1>, <group=2> and <group=3> to each shortcut.
