@@ -106,7 +106,7 @@ Change the default map to the CIRCA Player map you last created:
 
 
 ## About
-<img src="" alt="CREW-LOGO" width="130"/>  
+<img src="https://github.com/user-attachments/assets/53bc180d-4c9f-4a7f-8686-d2095f31852e" alt="CREW-LOGO" width="130"/>  
 <img src="https://github.com/user-attachments/assets/53bc180d-4c9f-4a7f-8686-d2095f31852e" alt="EMIL-XR-LOGO" width="100"/>
 
 > CIRCA, a submodule of EXP, is being developed by [CREW](http://crew.brussels) as part of [EMIL](https://emil-xr.eu/), the European Media and Immersion Lab, an Innovation Action funded by the European Union and co-funded by Innovate UK. 
