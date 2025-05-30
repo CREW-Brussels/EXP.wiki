@@ -4,9 +4,9 @@ CIRCA (Crew InteRaCtive Archive) is an implementation for Unreal Engine aimed at
 ***
 Requirements:
 - Unreal Engine 5.3
-- [Download](https://github.com/CREW-Brussels/CREWXRFramework.git) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
+- [Download](https://github.com/CREW-Brussels/CIRCA.git) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
 ```
-git add submodule https://github.com/CREW-Brussels/CREWXRFramework.git
+git add submodule https://github.com/CREW-Brussels/CIRCA.git
 ```
 ***
 
@@ -104,9 +104,10 @@ Change the default map to the CIRCA Player map you last created:
 
 ***
 
+
 ## About
-<img src="https://github.com/user-attachments/assets/bc9dba6e-2478-4d09-86ca-c735ae73f21b" alt="CREW-LOGO" width="130"/>  
-<img src="https://emil-xr.eu/wp-content/uploads/2022/10/logo_emil-272x300.png)" alt="EMIL-XR-LOGO" width="100"/>
+<img src="" alt="CREW-LOGO" width="130"/>  
+<img src="https://github.com/user-attachments/assets/53bc180d-4c9f-4a7f-8686-d2095f31852e" alt="EMIL-XR-LOGO" width="100"/>
 
 > CIRCA, a submodule of EXP, is being developed by [CREW](http://crew.brussels) as part of [EMIL](https://emil-xr.eu/), the European Media and Immersion Lab, an Innovation Action funded by the European Union and co-funded by Innovate UK. 
 
