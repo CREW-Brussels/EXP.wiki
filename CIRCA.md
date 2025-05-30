@@ -85,6 +85,12 @@ Perform the following steps after having made a recording:
 
 ![Screenshot 2025-04-03 121817](https://github.com/user-attachments/assets/2e82098c-a103-4028-9920-a51072f6ee17)
 
+5. For every XR player recorded you should:
+- open the recording of the level
+- double click on the sequencer of the player
+- mute the last transform (see screenshot)
+
+![CIRCA-VRPLAYER-MUTE](https://github.com/user-attachments/assets/d98f4fec-a6dc-44b4-9026-e89c11f2e7bc)
 
 ***
 
@@ -100,14 +106,13 @@ Change the default map to the CIRCA Player map you last created:
 
 ![Screenshot 2025-04-03 145005](https://github.com/user-attachments/assets/2c2b650d-ba8e-4e7f-8604-4999b0c7fc53)
 
--> You should now have a working app 
+-> You should now have a working app. If it was a multiplayer experience, it is also possible
 
 ***
 
-
 ## About
-<img src="https://github.com/user-attachments/assets/53bc180d-4c9f-4a7f-8686-d2095f31852e" alt="CREW-LOGO" width="130"/>  
-<img src="https://github.com/user-attachments/assets/53bc180d-4c9f-4a7f-8686-d2095f31852e" alt="EMIL-XR-LOGO" width="100"/>
+<img src="https://github.com/user-attachments/assets/2ffa225b-2966-4f68-8106-3fd403fd6988" alt="CREW-LOGO" width="130"/>  
+<img src="https://emil-xr.eu/wp-content/uploads/2022/10/logo_emil-272x300.png)" alt="EMIL-XR-LOGO" width="100"/>
 
 > CIRCA, a submodule of EXP, is being developed by [CREW](http://crew.brussels) as part of [EMIL](https://emil-xr.eu/), the European Media and Immersion Lab, an Innovation Action funded by the European Union and co-funded by Innovate UK. 
 
