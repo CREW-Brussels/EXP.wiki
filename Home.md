@@ -4,12 +4,12 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 
 ## **CREW XR Workflows**
 
-### [Vive Essentials](https://github.com/CREW-Brussels/EXP/wiki/Vive-Essentials)
-#### Vive Ultimate Trackers
-### Unreal Engine Essentials
-### Xsens Motion Capture system
-### [Auto-rigging](https://github.com/CREW-Brussels/EXP/wiki/Auto%E2%80%90rigging)
-### [Facial animation with Motion Capture](https://github.com/CREW-Brussels/EXP/wiki/Facial-animation-with-Motion-Capture)
+* ### [Vive Essentials](https://github.com/CREW-Brussels/EXP/wiki/Vive-Essentials)
+* #### Vive Ultimate Trackers
+* ### Unreal Engine Essentials
+* ### Xsens Motion Capture system
+* ### [Auto-rigging](https://github.com/CREW-Brussels/EXP/wiki/Auto%E2%80%90rigging)
+* ### [Facial animation with Motion Capture](https://github.com/CREW-Brussels/EXP/wiki/Facial-animation-with-Motion-Capture)
 
 
 ## **EXP**
