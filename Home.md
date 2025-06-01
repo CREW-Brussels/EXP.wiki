@@ -15,8 +15,8 @@ Aside from code, we also publish workflows and guidelines about how we use XR.
 ## **2.** **EXP**
 EXP is a framework for performative LBX. It combines state-of-the-art features for live perfomance in VR with motion capture and is built from the ground up for multiplayer applications.
 
-### 2.1 [CREW XR Template](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Template) 
-A pre-configured Unreal Engine template project.
+### 2.1 [CREW XR Template](https://github.com/CREW-Brussels/EXP/wiki/CREW-EXP-Template) 
+EXP_template is a ready-to-use Unreal Engine 5.3 template, with already implemented tools from our EXP framework.
 ### 2.2 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN) 
 A utility hub for streaming spatial peripherals over the network.
 ### 2.3 [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
