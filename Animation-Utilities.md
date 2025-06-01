@@ -1,10 +1,17 @@
-https://github.com/CREW-Brussels/CREWAnimationUtilities
-
 # CREWAnimationUtilities
 
 This UnrealEngine plugin contains utilities used by CREW to solve common problems when dealing with real-time VR performances.
 
 At this point it contains one animation node 
+
+***
+Requirements:
+- Unreal Engine 5.3
+- [Download](https://github.com/CREW-Brussels/CREWAnimationUtilities) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
+```
+git add submodule https://github.com/CREW-Brussels/CREWAnimationUtilities.git
+```
+***
 
 # EditBonePosition
 EditBonePosition is intended to modify the position of a bone in a skeletal mesh.
