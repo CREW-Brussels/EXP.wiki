@@ -33,7 +33,7 @@ An archival tool that allows for full recording of performances, which can be pl
 Tools for streaming motion capture data to embedded devices, drift correction of inertial mocap suits etc.
 ### 8. [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
 Replicate audio over local network to VR clients
-### 9. [CREW Video Routing](
+### 9. [CREW Video Routing]
 ### 10. [Magic Leap utilities](https://github.com/CREW-Brussels/EXP/wiki/Magic-Leap-utilities)
 A set of tools for Magic Leap AR glasses
 
