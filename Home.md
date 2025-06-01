@@ -24,6 +24,7 @@ An UE Plugin to receive OSC messages from the streaming headset.
 ### 3. [CREW XR Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Framework)
 A Plugin that contains CREW's XR essentials.
 ### 4. [CREW Network Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-Network-Framework)
+A Plugin that facilitate multiplayer and broadcasting.
 ### 5. [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
 Advanced tools for recording, playing and manipulating motion capture and other animation data during live performance.
 ### 6. [CIRCA](https://github.com/CREW-Brussels/EXP/wiki/CIRCA) 
