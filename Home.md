@@ -19,7 +19,7 @@ EXP is a framework for performative LBX. It combines state-of-the-art features f
 EXP_template is a ready-to-use Unreal Engine 5.3 template, with already implemented tools from our EXP framework.
 ### 2.1 [SPIN](https://github.com/CREW-Brussels/EXP/wiki/SPIN) 
 A utility hub for streaming spatial peripherals over the network.
-### 2.2 SPIN Osc](https://github.com/CREW-Brussels/SPINOsc)
+### 2.2 [SPIN Osc](https://github.com/CREW-Brussels/SPINOsc)
 An UE Plugin to receive OSC messages from the streaming headset.
 ### 3. [CREW XR Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Framework)
 A Plugin that contains CREW's XR essentials.
