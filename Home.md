@@ -34,6 +34,7 @@ Tools for streaming motion capture data to embedded devices, drift correction of
 ### 8. [Live Replicated Audio Capture](https://github.com/CREW-Brussels/CREWReplicatedAudioCapture)
 Replicate audio over local network to VR clients
 ### 9. [CREW Video Routing](https://github.com/CREW-Brussels/EXP/wiki/CREW-Video-Routing)
+A simple input/outputs system for Unreal Engine and a Blackmagic VideoHub.
 ### 10. [Magic Leap utilities](https://github.com/CREW-Brussels/EXP/wiki/Magic-Leap-utilities)
 A set of tools for Magic Leap AR glasses
 
