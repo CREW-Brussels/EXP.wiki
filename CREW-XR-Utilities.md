@@ -1,6 +1,6 @@
-# CREW XR Framework 
+# CREW XR Utilities
 
-CREW XR Framework is an Unreal Engine Plugin developed by CREW, that contains basic assets for the development of a multiplayer VR experience, with XR components such as hand tracking, physics, 1st person point of view and so on.
+CREW XR Utilities is an Unreal Engine Plugin developed by CREW, that contains basic assets for the development of a multiplayer VR experience, with XR components such as hand tracking, physics, 1st person point of view and so on.
 
 It contains:
 - Different components of our Manu Avatar, such as Skeletal Mesh, Mesh, Skeleton, animation sequences, animation blueprint, control rig, IK rig, Physics asset and T pose.
@@ -12,7 +12,7 @@ Requirements:
 - Unreal Engine 5.3
 - [Download](https://github.com/CREW-Brussels/CREWXRFramework.git) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
 ```
-git add submodule https://github.com/CREW-Brussels/CREWXRFramework.git
+git submodule add https://github.com/CREW-Brussels/CREWXRUtilities.git
 ```
 ***
 
