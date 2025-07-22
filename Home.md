@@ -23,7 +23,7 @@ A utility hub for streaming spatial peripherals over the network.
 An UE Plugin to receive OSC messages from the streaming headset.
 ### 3. [CREW XR Utilities](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Utilities)
 A Plugin that contains CREW's XR essentials.
-### 4. [CREW Network Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-Network-Utilities)
+### 4. [CREW Network Utilities](https://github.com/CREW-Brussels/EXP/wiki/CREW-Network-Utilities)
 A Plugin that facilitate multiplayer and broadcasting.
 ### 5. [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
 Advanced tools for recording, playing and manipulating motion capture and other animation data during live performance.
