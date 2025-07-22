@@ -1,4 +1,4 @@
-Embodied XR Performance framework: an open source framework for XR creation, with a focus on performative LBX. EXP embeds advanced features and tools developed by CREW into a standardised framework. The framework is centred around Unreal Engine 5.3.
+Embodied XR Performance framework (EXP): an open source framework for XR creation, with a focus on performative LBX. EXP embeds advanced features and tools developed by CREW into a standardised framework. The framework is centred around Unreal Engine 5.3.
 
 Aside from code, we also publish workflows and guidelines about how we use XR.
 
@@ -21,9 +21,9 @@ EXP_template is a ready-to-use Unreal Engine 5.3 template, with already implemen
 A utility hub for streaming spatial peripherals over the network.
 ### 2.2 [SPIN OSC](https://github.com/CREW-Brussels/EXP/wiki/SPIN-OSC)
 An UE Plugin to receive OSC messages from the streaming headset.
-### 3. [CREW XR Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Framework)
+### 3. [CREW XR Utilities](https://github.com/CREW-Brussels/EXP/wiki/CREW-XR-Utilities)
 A Plugin that contains CREW's XR essentials.
-### 4. [CREW Network Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-Network-Framework)
+### 4. [CREW Network Framework](https://github.com/CREW-Brussels/EXP/wiki/CREW-Network-Utilities)
 A Plugin that facilitate multiplayer and broadcasting.
 ### 5. [CHORUS](https://github.com/CREW-Brussels/EXP/wiki/CHORUS) 
 Advanced tools for recording, playing and manipulating motion capture and other animation data during live performance.
