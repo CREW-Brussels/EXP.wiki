@@ -1,6 +1,6 @@
-# CREW Network Framework
+# CREW Network Utilities
 
-*CREW Network Framework* is an Unreal Engine plugin that creates a communication between different Unreal Applications. 
+*CREW Network Utilities* is an Unreal Engine plugin that creates a communication between different Unreal Applications. 
  
 **It allows:**
  * Multicasting and unicasting between Unreal applications and projects
