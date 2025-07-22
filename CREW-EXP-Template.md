@@ -1,6 +1,6 @@
 # EXP Template
 
-The EXP Template is a ready-to-use Unreal Engine 5.3 project that contains all of our submodules developed within the EXP Framework, which is designed for multiplayer, embodied XR experiences.
+The [EXP Template](https://github.com/CREW-Brussels/CREW_Template/tree/main) is a ready-to-use Unreal Engine 5.3 project that contains all of our submodules developed within the EXP Framework, which is designed for multiplayer, embodied XR experiences.
 Feel free to use and experiment with it!
 
 This project is ideal for LBX (Large-Base Experiences). It is perfect for a performer and a Unreal/VR technician duo.
@@ -11,8 +11,8 @@ EXP_Template contains the following submodules developed by CREW:
 - [CHORUS](https://github.com/CREW-Brussels/CHORUS/tree/main)
 - [CIRCA](https://github.com/CREW-Brussels/CIRCA/tree/main)
 - [CREWAnimationUtilities](https://github.com/CREW-Brussels/CREWAnimationUtilities/tree/main)
-- [CREWNetworkFramework](https://github.com/CREW-Brussels/CREWNetworkFramework/tree/main)
-- [CREWXRFramework](https://github.com/CREW-Brussels/CREWXRFramework/tree/main)
+- [CREWNetworkUtilities](https://github.com/CREW-Brussels/CREWNetworkUtilities/tree/main)
+- [CREWXRUtilities](https://github.com/CREW-Brussels/CREWXRUtilities/tree/main)
 - [SPINOSC](https://github.com/CREW-Brussels/SPINOSC/tree/main)
 
 ***
@@ -56,7 +56,7 @@ The server (main computer with Unreal Editor), should be in Play mode.
 ## Set up a multiplayer experience, with multiple clients (the players, meaning the immersants and performer in that case) and a server
 ### Method 1 (easiest): 
 
-The project is already set up with the [CREW Network Framework plugin](https://github.com/CREW-Brussels/CREWNetworkFramework/tree/main), but you can get to understand more how it works in the documentation.
+The project is already set up with the [CREW Network Utilities plugin](https://github.com/CREW-Brussels/CREWNetworkUtilities/tree/main), but you can get to understand more how it works in the documentation.
 It will always work as long as all the application name in the settings and ports are the same, and that they are connected on the same network.
 
 
