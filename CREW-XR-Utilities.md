@@ -10,7 +10,7 @@ It contains:
 ***
 Requirements:
 - Unreal Engine 5.3
-- [Download](https://github.com/CREW-Brussels/CREWXRFramework.git) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
+- [Download](https://github.com/CREW-Brussels/CREWXRUtilities.git) the plugin's folder in the Plugins folder of your project here or if your project is on git, add this command in the Plugins folder of your project:
 ```
 git submodule add https://github.com/CREW-Brussels/CREWXRUtilities.git
 ```
