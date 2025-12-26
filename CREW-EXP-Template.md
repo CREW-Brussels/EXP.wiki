@@ -1,6 +1,6 @@
 # EXP Template
 
-The [EXP Template](https://github.com/CREW-Brussels/CREW_Template/tree/main) is a ready-to-use Unreal Engine 5.3 project that contains all of our submodules developed within the EXP Framework, which is designed for multiplayer, embodied XR experiences.
+The EXP Template is a ready-to-use Unreal Engine 5.3 project that contains all of our submodules developed within the EXP Framework, which is designed for multiplayer, embodied XR experiences.
 Feel free to use and experiment with it!
 
 This project is ideal for LBX (Large-Base Experiences). It is perfect for a performer and a Unreal/VR technician duo.
@@ -41,15 +41,16 @@ A typical demo using this template involves the following situation:
 The server (main computer with Unreal Editor), should be in Play mode.
 >   To make sure that multiplayer works, please make sure in Playmode settings (the three dots on the right of the viewport play buttons), that the **Net Mode** is set to **Play As Listen Server**. This will allow receiving data from the server, and so trackers and other headsets information.
 
-![68747470733a2f2f74393031323137323438372e702e636c69636b75702d6174746163686d656e74732e636f6d2f74393031323137323438372f61366662376465662d653565382d343431662d623733372d6230653730666661366637362f53637265656e73686f74253230323032342d30392d303625323031323132](https://github.com/user-attachments/assets/c2dba806-dcbd-4974-8f3f-b062a17380a9)
+
+> <img width="560" height="498" alt="450224081-c2dba806-dcbd-4974-8f3f-b062a17380a9" src="https://github.com/user-attachments/assets/9da00166-1ab8-4d09-884b-d7f702d3f0e6" />
 
 
 
 > You should also check that the Gamemode, by clicking on the blueprint class logo, make sure that the world override is using a gamemode with your VR Player.
 
->![](https://github.com/user-attachments/assets/e8f4ce30-7cf6-4a09-8049-f6f056e7717a)
+> <img width="51" height="42" alt="450228039-e8f4ce30-7cf6-4a09-8049-f6f056e7717a" src="https://github.com/user-attachments/assets/d800348c-936d-41df-9c96-84641c216694" />
 
->![](https://github.com/user-attachments/assets/fa36a125-df7f-4a91-8bcb-5e683046822e)
+> <img width="579" height="40" alt="450228006-fa36a125-df7f-4a91-8bcb-5e683046822e" src="https://github.com/user-attachments/assets/a42f3680-6223-473c-b406-ea57afaa3f37" />
 
 ***
 
@@ -107,11 +108,13 @@ Here, since it's the ABP sending the animation data, you can replace the node wi
 ### Select the role of your players 
 
 Once you launch the server, in the server editor mode, you able to chose which one of the player connected, in our case the person wearing a mocap suit, is the performer.
-![Screenshot 2025-06-02 175101](https://github.com/user-attachments/assets/9773dc09-386b-4504-81f1-1ed1b1ab1a96)
+<img width="1907" height="1119" alt="451834925-9773dc09-386b-4504-81f1-1ed1b1ab1a96" src="https://github.com/user-attachments/assets/ccc8f501-f760-495a-abec-1400c553c35b"/>
+
 - Select the performer player in the server editor mode. The VR Player 0 is the server by default. 
 - search *role*
 - click on the button *is performer*. There is also a button *is immersant* but every player is immersant by default.
-![Screenshot 2025-06-05 121744](https://github.com/user-attachments/assets/b97f044d-43e4-4dec-8e86-a19354b04923)
+<img width="1908" height="1149" alt="451834705-b97f044d-43e4-4dec-8e86-a19354b04923" src="https://github.com/user-attachments/assets/2a93b728-2d54-4f26-9d2b-61f9de676599" />
+
 
 ***
 
@@ -119,13 +122,15 @@ Once you launch the server, in the server editor mode, you able to chose which o
 
 In this example, we are uing an echo manager (echos are the iterations triggered by the performer with the left trigger in that case) and crowd manager (crowd is the population of recorded and replayed avatars created by the performer).
 Always make sure the Bluprint of your perforer is linked to the following blueprints from Chorus like on the picture: BP_ChorusEchoManager and BP_ChorusCrowdManager. Otherwise the performer's tools won't work.
-![Screenshot 2025-06-02 175002](https://github.com/user-attachments/assets/75d2a12e-dea9-41a0-a863-0d2ae74b935d)
+<img width="1890" height="1113" alt="451806795-75d2a12e-dea9-41a0-a863-0d2ae74b935d" src="https://github.com/user-attachments/assets/797c79a1-e672-4481-a086-d39cfaa5c932"/>
+
 
 You are able to modify the settings of the crowd and echoes with BP_ChorusEchoManager and BP_ChorusCrowdManager that are in your scene. The pool size is the number of avatars that will be generated either for the echoes or the crowd. 
 
-![Screenshot 2025-06-02 175026](https://github.com/user-attachments/assets/b7737ee0-934c-41f7-bdd3-e8a0199d268f)
+<img width="1909" height="1099" alt="451807162-b7737ee0-934c-41f7-bdd3-e8a0199d268f" src="https://github.com/user-attachments/assets/4fc5153a-e584-4728-8c39-4f0d5103cf4d" />
 
-![Screenshot 2025-06-02 175042](https://github.com/user-attachments/assets/9778c45b-bd5c-4627-9b54-5279709303c6)
+<img width="1918" height="1108" alt="451807200-9778c45b-bd5c-4627-9b54-5279709303c6" src="https://github.com/user-attachments/assets/eddc94fc-2eb5-4853-8e3d-f72a691f35f1" />
+
 
 The performer has the following buttons:
   - Right Trigger: Launch and unlaunch the echoes
@@ -141,15 +146,24 @@ The performer has the following buttons:
   - Right thumbstick down (or left thumbsitck for Cosmos and Focus3 controllers): Decrease speed of your last recording
   - Right trigger: Change the visibility of the immersants. They will however still see each other at a minimum distance, so they don't bump into each other. The performer will always see them but the mesh will look different when the immersants are unvisible to one another.
  
-![Screenshot 2025-06-02 175218](https://github.com/user-attachments/assets/e52b868d-5bd4-447b-8f97-8c7df875cb13)
+<img width="1651" height="598" alt="451789063-e52b868d-5bd4-447b-8f97-8c7df875cb13" src="https://github.com/user-attachments/assets/03662ec7-e2f9-44f8-a579-5a03ddc6280d" />
 
-![Screenshot 2025-06-02 175250](https://github.com/user-attachments/assets/f2099e49-280f-4828-85e7-064592e0f96a)
+<img width="1648" height="542" alt="451789136-f2099e49-280f-4828-85e7-064592e0f96a" src="https://github.com/user-attachments/assets/aae283e3-b99b-47cb-a451-d42b3bdbfb8c" />
+
 
 ***
 
 ### Archive your experience with CIRCA
 For this, you should follow [CIRCA's documentation](https://github.com/CREW-Brussels/CIRCA/tree/main).
 
-***
+
 ## About
 <img src="https://github.com/user-attachments/assets/2ffa225b-2966-4f68-8106-3fd403fd6988" alt="CREW-LOGO" width="130"/>  
+<img src="https://emil-xr.eu/wp-content/uploads/2022/10/logo_emil-272x300.png)" alt="EMIL-XR-LOGO" width="100"/>
+
+> EXP Template is being developed by [CREW](http://crew.brussels) as part of [EMIL](https://emil-xr.eu/), the European Media and Immersion Lab, an Innovation Action funded by the European Union and co-funded by Innovate UK. 
+
+## Funding
+<img src="https://emil-xr.eu/wp-content/uploads/2022/10/EN-Funded-by-the-EU-POS-1024x215.png)" alt="EU" height="100"/>
+
+> This project has received funding from the European Union's Horizon Europe Research and Innovation Programme under Grant Agreement No 101070533 EMIL.
