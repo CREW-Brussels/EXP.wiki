@@ -6,7 +6,7 @@ It contains:
 - Different components of our Manu Avatar, such as Skeletal Mesh, Mesh, Skeleton, animation sequences, animation blueprint, control rig, IK rig, Physics asset and T pose.
 - an XR player for the immersants or performer, with hand tracking.
 
-<img width="1563" height="393" alt="449767209-0a9e4d5d-29d7-4766-8bbd-7d974b503b0f" src="https://github.com/user-attachments/assets/c946b139-b4bd-47ef-a8ed-6228d1155b04" />
+<img width="1563" alt="449767209-0a9e4d5d-29d7-4766-8bbd-7d974b503b0f" src="https://github.com/user-attachments/assets/c946b139-b4bd-47ef-a8ed-6228d1155b04" />
 
 
 ***
