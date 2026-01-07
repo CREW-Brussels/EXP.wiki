@@ -50,7 +50,7 @@ git submodule add https://github.com/CREW-Brussels/CHORUS.git
 It's composed of a sequence player (or live link if you're using MOCAP) and Chorus Recorder.
 The sequence player here will be the one being recorded.
   
-<img width="865" height="445" alt="429415466-6e7093bb-cd8f-4500-a186-6e145f899b8f" src="https://github.com/user-attachments/assets/a96cd55b-1224-4f88-9385-3c1a62ae2e7a" />
+<img alt="429415466-6e7093bb-cd8f-4500-a186-6e145f899b8f" src="https://github.com/user-attachments/assets/a96cd55b-1224-4f88-9385-3c1a62ae2e7a" />
 
 
 > _For the example, we are using a run animation. But any animation file, live or not, can be used_
@@ -60,7 +60,7 @@ The sequence player here will be the one being recorded.
 
 
 
-<img width="877" height="430" alt="429415524-c909d190-22a3-4bbe-ab15-8864ba18d43c" src="https://github.com/user-attachments/assets/a4e44cf9-9256-46ee-a531-c921615310bc" />
+<img alt="429415524-c909d190-22a3-4bbe-ab15-8864ba18d43c" src="https://github.com/user-attachments/assets/a4e44cf9-9256-46ee-a531-c921615310bc" />
 
 > _For the example, we are using an idle animation. But any animation file, live or not, can be used_
 ***
@@ -73,7 +73,7 @@ The sequence player here will be the one being recorded.
 → **BP\_ChorusRecorder**
 
 * Import your skeleton mesh in the blueprint
-<img width="1908" height="1081" alt="443272948-21b4be36-e003-4430-ba02-0c108b0a6a24" src="https://github.com/user-attachments/assets/82decd69-a220-457c-a20f-9e89b5ed6e9c" />
+<img alt="443272948-21b4be36-e003-4430-ba02-0c108b0a6a24" src="https://github.com/user-attachments/assets/82decd69-a220-457c-a20f-9e89b5ed6e9c" />
 
 
 ![](https://t9012172487.p.clickup-attachments.com/t9012172487/069fd209-4656-4cc4-a5ba-058ace23a82a/Screenshot%202025-03-28%20134109.png)
@@ -105,7 +105,7 @@ The sequence player here will be the one being recorded.
 As part of the example, we've decided here to add inputs + and - from keyboard and from the gamepad controller to modify the speed. We are using an Inputs Mapping Context and Input Actions. You should then first enable inputs in the event graph. If you need to know more about inputs, you can find more in [Unreal's documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine).
 
 
-<img width="1180" height="412" alt="429019316-cbeb1c28-874b-4cef-b9f3-6ff0827811ef" src="https://github.com/user-attachments/assets/8407ab25-3e11-405f-a6e2-45e7cb919f36" />
+<img alt="429019316-cbeb1c28-874b-4cef-b9f3-6ff0827811ef" src="https://github.com/user-attachments/assets/8407ab25-3e11-405f-a6e2-45e7cb919f36" />
 
 
 
@@ -115,7 +115,7 @@ You should drag and drop it in your event graph, and Set Speed. We use the nodes
 We use the node _Set Player Speed_ from ChorusSubsystem to modify the speed of the replay, but it can also modified on some of the nodes themselves if "speed" is mentionned.
 
 
-<img width="1906" height="812" alt="429020467-95dd88c6-3a4f-4513-94fc-2bdc2d7dfb87" src="https://github.com/user-attachments/assets/5f14b109-1dc5-47a0-9c2a-c9a2f6f7a9a4" />
+<img alt="429020467-95dd88c6-3a4f-4513-94fc-2bdc2d7dfb87" src="https://github.com/user-attachments/assets/5f14b109-1dc5-47a0-9c2a-c9a2f6f7a9a4" />
 
 
 ***
@@ -148,14 +148,14 @@ Cue points from start and stop recording nodes should be promoted as variables
 On Start Recording Node, **Track should set at 0 by default**, it will then never overwrite a used track.
 
 
-<img width="1520" height="809" alt="428981582-2109b104-cc9f-4ff6-bf00-dd59525a3313" src="https://github.com/user-attachments/assets/0d72b490-d6f5-49b3-9867-d317bd12d0ae" />
+<img alt="428981582-2109b104-cc9f-4ff6-bf00-dd59525a3313" src="https://github.com/user-attachments/assets/0d72b490-d6f5-49b3-9867-d317bd12d0ae" />
 
 
 After the Stop recording node, with the node _Get Actor of Class_, chose Actor Class **BP\_ChorusPlayer** that we created earlier. It will allow replaying the recorded animation in the player.
 We are also using the Speed variable created earlier in BP_Chorus Player. From the node Get Actor of Glass, we're going to search as return value "get Speed", in order to use the Speed variable controllable with the - and + inputs or from the gamepad.
   
 
-<img width="1919" height="799" alt="428982055-61d38101-93b4-4bac-998d-ffde81f5e0a3" src="https://github.com/user-attachments/assets/16ab598a-3116-4a17-8c40-b8c3297ee139" />
+<img alt="428982055-61d38101-93b4-4bac-998d-ffde81f5e0a3" src="https://github.com/user-attachments/assets/16ab598a-3116-4a17-8c40-b8c3297ee139" />
 
 
 ***
@@ -183,7 +183,7 @@ Using that, all of the echoes are able to be recorded and replayed using our CIR
 
 1. In the **BP\_ChorusRecorder** like created earlier, create these nodes:
 
-<img width="1800" height="480" alt="429019812-df520d35-94ba-4363-a920-e26cb0e7f4b7" src="https://github.com/user-attachments/assets/167fc261-a5b9-4d3f-85f2-e4ed65687b5f" />
+<img alt="429019812-df520d35-94ba-4363-a920-e26cb0e7f4b7" src="https://github.com/user-attachments/assets/167fc261-a5b9-4d3f-85f2-e4ed65687b5f" />
 
 
 
@@ -198,11 +198,11 @@ Using that, all of the echoes are able to be recorded and replayed using our CIR
 
 > In this case, because we are using a hovering animation (the character is runing but not moving forward), we can add these aditional nodes in the BP_ChorusRecorder:
 > 
-> <img width="637" height="516" alt="429420167-adad055c-a1ec-487a-a9b2-a02990b8d821" src="https://github.com/user-attachments/assets/2a6fe4a9-693e-497d-b1fb-e02bd567a00c" />
+> <img alt="429420167-adad055c-a1ec-487a-a9b2-a02990b8d821" src="https://github.com/user-attachments/assets/2a6fe4a9-693e-497d-b1fb-e02bd567a00c" />
 > 
 > Add EditBonePosition in the ABP_ChorusRecorder:
 > 
-> <img width="990" height="348" alt="429420782-3795dedd-5a74-4edc-9301-6ae128620144" src="https://github.com/user-attachments/assets/37372bd8-a149-4f06-bcf9-a8dfe40ae11c" />
+> <img alt="429420782-3795dedd-5a74-4edc-9301-6ae128620144" src="https://github.com/user-attachments/assets/37372bd8-a149-4f06-bcf9-a8dfe40ae11c" />
 > As a parameter of this node, chose the bone Pelvis
 
 ***
