@@ -122,7 +122,7 @@ Once you launch the server, in the server editor mode, you able to chose which o
 
 In this example, we are uing an echo manager (echos are the iterations triggered by the performer with the left trigger in that case) and crowd manager (crowd is the population of recorded and replayed avatars created by the performer).
 Always make sure the Bluprint of your perforer is linked to the following blueprints from Chorus like on the picture: BP_ChorusEchoManager and BP_ChorusCrowdManager. Otherwise the performer's tools won't work.
-<img width="1890" height="1113" alt="451806795-75d2a12e-dea9-41a0-a863-0d2ae74b935d" src="https://github.com/user-attachments/assets/797c79a1-e672-4481-a086-d39cfaa5c932"/>
+<img alt="451806795-75d2a12e-dea9-41a0-a863-0d2ae74b935d" src="https://github.com/user-attachments/assets/797c79a1-e672-4481-a086-d39cfaa5c932"/>
 
 
 You are able to modify the settings of the crowd and echoes with BP_ChorusEchoManager and BP_ChorusCrowdManager that are in your scene. The pool size is the number of avatars that will be generated either for the echoes or the crowd. 
