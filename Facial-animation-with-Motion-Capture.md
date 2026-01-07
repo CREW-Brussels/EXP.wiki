@@ -121,12 +121,13 @@ Best Practices
 [https://faceit-doc.readthedocs.io/en/latest/landmarks/](https://faceit-doc.readthedocs.io/en/latest/landmarks/) 
 
 1. Place the landmarks and adjust to the shape
+<img width="683" height="806" alt="_q15dZL3" src="https://github.com/user-attachments/assets/67777c21-2622-409f-ae45-9906b20a87d2" />
 
-</ol><p><img width="300" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdgfOEVJGjWXBM2T_SzMbHguq2OJQZ6do5f-L-zVuBm3PGeINJnSlEi9tOZcRXuEMJWKyUEgOHqb4Pc-kT4puBr5GjWmK6WkV0eObFsI1N8IuLVAL8nF5LugZGhyrDyAg_7cAAi4zeygbLhlncxCr-PJhI6?key=0yRIvAi2MQIW43IgR91S8g"/>
 
 1. Project landmarks and adjust
 
-<img width="300" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfcmIFd7yI-tfgkLAAve_-kEk9kuAiZUg54YOByZkEZdU7e0tVxw6h0Q4_8vN8SyUMdNrouPVgfySqqlf83IZOXx7FRKO-Xkl4WLBzk23yQJv4fWRhx7PCv3tiv8B0iJsjSwkf3PF6ePJ7ekwGVCio7rdDk?key=0yRIvAi2MQIW43IgR91S8g"/>
+
+<img width="589" height="794" alt="GH7mt8lN" src="https://github.com/user-attachments/assets/5624f4ac-e3b1-4ed9-ab82-c49b78607f8b" />
 
 1. Check from all sides. If not sure, consult the [documentation link](https://faceit-doc.readthedocs.io/en/latest/landmarks/).
 2. Manually or automatically define eyes. In the case of Wieke, manual is needed since there are no vertex groups for the eyes.
@@ -137,7 +138,8 @@ Best Practices
 
 1. Generate FaceIt Rig
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcJnLEzCrht6tslpfAvHNq5u7WOSz9TlA0_pOeMJKjUZVxCCuIWGqSsFtFALRi63b86tKzYNRg8ZTYLNega1GClqg1rFNWQRDGkuUWx1BsdtWXwdktrtJ1nnFEkbzZN5tGxEAhO7id61noKqqKQUhR-HOM?key=0yRIvAi2MQIW43IgR91S8g)
+<img width="393" height="566" alt="q2ykXhaD" src="https://github.com/user-attachments/assets/f83cd54c-74c4-461e-8200-9d559e87f67c" />
+
 
 1. Go back to Landmarks if some stuff is off
 2. Bind with preset settings
@@ -155,4 +157,5 @@ Best Practices
 
 Follow the steps from the first page.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOGYKTpUXzkFro-Ewf-hjMelWeKzyGasPLlbT2eMvDemI3ulVe6vlbSaWcYTuVAnX9PbnrivYQsuBzd_jzgGI5QRLpxa3AEM9ir9CT6170zxmDA0TqtuUCOkdKd9y-dA5erp6pS47yfYK6ysnWGt2uREOz?key=0yRIvAi2MQIW43IgR91S8g)![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfHGRApBLDhCm6PjuFjTzdGbLe1UfLXIO2wBYNBfpD1Umoq-zvaD4T3ALv0WCT5tx5eKB5wzz5RJBOey8BCxx0H_ZgVg8V2OoTaJbe9mLqUngqhSeIqQhAUn5dEHYqxNRIk0nQsg8I7J5pE6zUsRMbwCls?key=0yRIvAi2MQIW43IgR91S8g)
+<img width="332" height="361" alt="JllkcLC0" src="https://github.com/user-attachments/assets/44d5cd4d-e419-49a9-a534-c9ee3964e7e8" />
+<img width="360" height="357" alt="I0dQj00R" src="https://github.com/user-attachments/assets/c549f667-730e-433b-a1a3-570a6e7c6dff" />
