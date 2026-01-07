@@ -108,12 +108,12 @@ Here, since it's the ABP sending the animation data, you can replace the node wi
 ### Select the role of your players 
 
 Once you launch the server, in the server editor mode, you able to chose which one of the player connected, in our case the person wearing a mocap suit, is the performer.
-<img width="1907" height="1119" alt="451834925-9773dc09-386b-4504-81f1-1ed1b1ab1a96" src="https://github.com/user-attachments/assets/ccc8f501-f760-495a-abec-1400c553c35b"/>
+<img height="1119" alt="451834925-9773dc09-386b-4504-81f1-1ed1b1ab1a96" src="https://github.com/user-attachments/assets/ccc8f501-f760-495a-abec-1400c553c35b"/>
 
 - Select the performer player in the server editor mode. The VR Player 0 is the server by default. 
 - search *role*
 - click on the button *is performer*. There is also a button *is immersant* but every player is immersant by default.
-<img width="1908" height="1149" alt="451834705-b97f044d-43e4-4dec-8e86-a19354b04923" src="https://github.com/user-attachments/assets/2a93b728-2d54-4f26-9d2b-61f9de676599" />
+<img height="1149" alt="451834705-b97f044d-43e4-4dec-8e86-a19354b04923" src="https://github.com/user-attachments/assets/2a93b728-2d54-4f26-9d2b-61f9de676599" />
 
 
 ***
@@ -127,9 +127,9 @@ Always make sure the Bluprint of your perforer is linked to the following bluepr
 
 You are able to modify the settings of the crowd and echoes with BP_ChorusEchoManager and BP_ChorusCrowdManager that are in your scene. The pool size is the number of avatars that will be generated either for the echoes or the crowd. 
 
-<img width="1909" height="1099" alt="451807162-b7737ee0-934c-41f7-bdd3-e8a0199d268f" src="https://github.com/user-attachments/assets/4fc5153a-e584-4728-8c39-4f0d5103cf4d" />
+<img height="1099" alt="451807162-b7737ee0-934c-41f7-bdd3-e8a0199d268f" src="https://github.com/user-attachments/assets/4fc5153a-e584-4728-8c39-4f0d5103cf4d" />
 
-<img width="1918" height="1108" alt="451807200-9778c45b-bd5c-4627-9b54-5279709303c6" src="https://github.com/user-attachments/assets/eddc94fc-2eb5-4853-8e3d-f72a691f35f1" />
+<img height="1108" alt="451807200-9778c45b-bd5c-4627-9b54-5279709303c6" src="https://github.com/user-attachments/assets/eddc94fc-2eb5-4853-8e3d-f72a691f35f1" />
 
 
 The performer has the following buttons:
@@ -146,9 +146,9 @@ The performer has the following buttons:
   - Right thumbstick down (or left thumbsitck for Cosmos and Focus3 controllers): Decrease speed of your last recording
   - Right trigger: Change the visibility of the immersants. They will however still see each other at a minimum distance, so they don't bump into each other. The performer will always see them but the mesh will look different when the immersants are unvisible to one another.
  
-<img width="1651" height="598" alt="451789063-e52b868d-5bd4-447b-8f97-8c7df875cb13" src="https://github.com/user-attachments/assets/03662ec7-e2f9-44f8-a579-5a03ddc6280d" />
+<img height="598" alt="451789063-e52b868d-5bd4-447b-8f97-8c7df875cb13" src="https://github.com/user-attachments/assets/03662ec7-e2f9-44f8-a579-5a03ddc6280d" />
 
-<img width="1648" height="542" alt="451789136-f2099e49-280f-4828-85e7-064592e0f96a" src="https://github.com/user-attachments/assets/aae283e3-b99b-47cb-a451-d42b3bdbfb8c" />
+<img height="542" alt="451789136-f2099e49-280f-4828-85e7-064592e0f96a" src="https://github.com/user-attachments/assets/aae283e3-b99b-47cb-a451-d42b3bdbfb8c" />
 
 
 ***
